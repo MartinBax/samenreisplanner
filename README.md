@@ -13,6 +13,7 @@ De hele site is één bestand voor Cloudflare Workers: `openbaar-worker.js`. De 
    - `TOMTOM_KEY` (geheim)
    - `GOOGLE_KEY` (geheim, mag ontbreken)
    - `CONTACT` (e-mailadres of website, verplicht voor Transitous)
+4. Voor meldingen: voeg onder Settings, Trigger Events een Cron Trigger toe met `* * * * *`.
 
 Zet sleutels en wachtwoorden nooit in de code.
 
